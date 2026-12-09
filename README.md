@@ -115,7 +115,7 @@ ura-financeira-demo/
 
 ---
 
-**Acesso ao site de demonstração: [Aurora Financeira](https://dayanepereiracosta.github.io/site-demo-modopiloto/)**
+**Acesso ao site de demonstração: [Modo Piloto Consultoria](https://dayanepereiracosta.github.io/site-demo-modopiloto/)**
 
 ---
 
